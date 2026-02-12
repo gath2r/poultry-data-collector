@@ -1,0 +1,16 @@
+{
+  "name": "poultry-data-collector",
+  "version": "1.0.0",
+  "description": "한국 양계산업 데이터 자동 수집기",
+  "main": "scripts/collect.js",
+  "scripts": {
+    "collect": "node scripts/collect.js",
+    "deploy": "firebase deploy --only hosting"
+  },
+  "dependencies": {
+    "node-fetch": "^2.7.0",
+    "cheerio": "^1.0.0"
+  },
+  "author": "gath2r",
+  "license": "MIT"
+}
